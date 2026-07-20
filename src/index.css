@@ -1,0 +1,23 @@
+@media print {
+  body {
+    background: white;
+  }
+
+  button {
+    display: none;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .no-print {
+    display: none;
+  }
+
+  #invoice {
+    width: 100%;
+    box-shadow: none;
+    border: none;
+  }
+}
